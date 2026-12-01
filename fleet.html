@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Compare DriveEase SUVs, premium SUVs, and sedans with transparent daily pricing." />
+    <meta name="theme-color" content="#071126" />
+    <title>Our Fleet — DriveEase Rentals</title>
+    <link rel="icon" href="assets/logo.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body data-page="fleet">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div data-site-header></div>
+
+    <main id="main-content">
+      <section class="page-hero page-hero-fleet">
+        <div class="container page-hero-content reveal">
+          <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Fleet</span></nav>
+          <p class="eyebrow eyebrow-light"><span></span> The DriveEase collection</p>
+          <h1>Find the car that fits <em>your kind of road.</em></h1>
+          <p>From easy city runs to full-family escapes, compare every vehicle at a glance.</p>
+        </div>
+        <div class="fleet-hero-cars" aria-hidden="true">
+          <img class="fleet-hero-car fleet-hero-car-back" src="assets/elite-range-v8.avif" alt="" />
+          <img class="fleet-hero-car fleet-hero-car-front" src="assets/cruiser-x7.avif" alt="" />
+        </div>
+      </section>
+
+      <section class="section fleet-catalog" aria-labelledby="catalog-title">
+        <div class="container">
+          <div class="catalog-toolbar reveal">
+            <div>
+              <p class="micro-label">Available today</p>
+              <h2 id="catalog-title">Choose your ride</h2>
+            </div>
+            <div class="catalog-count" aria-live="polite"><strong data-result-count>3</strong> cars match</div>
+          </div>
+
+          <div class="filter-panel reveal" aria-label="Fleet filters">
+            <div class="filter-tabs" role="group" aria-label="Filter by vehicle type">
+              <button class="filter-tab is-active" type="button" data-filter="all">All cars</button>
+              <button class="filter-tab" type="button" data-filter="suv">SUV</button>
+              <button class="filter-tab" type="button" data-filter="premium-suv">Premium SUV</button>
+              <button class="filter-tab" type="button" data-filter="sedan">Sedan</button>
+            </div>
+            <label class="sort-control">
+              <span>Sort by</span>
+              <select id="fleet-sort">
+                <option value="recommended">Recommended</option>
+                <option value="price-low">Price: low to high</option>
+                <option value="price-high">Price: high to low</option>
+                <option value="seats">Most seats</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="active-search-summary" data-search-summary hidden>
+            <div>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s7-4.8 7-11a7 7 0 1 0-14 0c0 6.2 7 11 7 11Z" /><circle cx="12" cy="10" r="2.5" /></svg>
+              <p><strong data-search-location></strong><span data-search-dates></span></p>
+            </div>
+            <a href="booking.html">Edit trip</a>
+          </div>
+
+          <div class="catalog-grid" data-fleet-grid aria-live="polite"></div>
+          <div class="empty-state" data-empty-state hidden>
+            <span>⌁</span>
+            <h3>No cars in this category</h3>
+            <p>Try another vehicle type or view the full fleet.</p>
+            <button class="button button-primary" type="button" data-reset-filters>Show all cars</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section comparison-section" aria-labelledby="compare-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow"><span></span> At a glance</p>
+              <h2 id="compare-title">Not sure which one?</h2>
+            </div>
+            <p>Use this quick guide to match a vehicle to the kind of trip you’re planning.</p>
+          </div>
+          <div class="comparison-table-wrap reveal">
+            <table class="comparison-table">
+              <thead><tr><th>Vehicle</th><th>Best for</th><th>Seats</th><th>Transmission</th><th>Daily rate</th><th></th></tr></thead>
+              <tbody>
+                <tr><td><strong>Cruiser X7</strong><small>SUV</small></td><td>Family road trips</td><td>7</td><td>Automatic</td><td>₹4,500</td><td><a href="booking.html?vehicle=cruiser-x7">Choose →</a></td></tr>
+                <tr><td><strong>Elite Range V8</strong><small>Premium SUV</small></td><td>Luxury escapes</td><td>5</td><td>Automatic</td><td>₹8,000</td><td><a href="booking.html?vehicle=elite-range-v8">Choose →</a></td></tr>
+                <tr><td><strong>Executive Class S</strong><small>Sedan</small></td><td>City &amp; business</td><td>5</td><td>Automatic</td><td>₹3,500</td><td><a href="booking.html?vehicle=executive-class-s">Choose →</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-cta section-cta-light">
+        <div class="container cta-panel reveal">
+          <div>
+            <p class="eyebrow eyebrow-light"><span></span> All cars include support</p>
+            <h2>Found your match?</h2>
+          </div>
+          <a class="button button-white button-large" href="booking.html">Check availability <span>↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="vehicle-dialog" id="vehicle-dialog" aria-labelledby="vehicle-dialog-title">
+      <button class="dialog-close" type="button" data-close-dialog aria-label="Close vehicle details">×</button>
+      <div data-vehicle-dialog-content></div>
+    </dialog>
+
+    <div data-site-footer></div>
+    <div class="toast" role="status" aria-live="polite" aria-hidden="true"></div>
+  </body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact DriveEase Rentals for booking help, airport delivery, corporate rentals, and long-term plans." />
+    <meta name="theme-color" content="#071126" />
+    <title>Contact Us — DriveEase Rentals</title>
+    <link rel="icon" href="assets/logo.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body data-page="contact">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div data-site-header></div>
+
+    <main id="main-content">
+      <section class="contact-hero">
+        <div class="contact-hero-image" aria-hidden="true"><img src="assets/elite-range-v8.avif" alt="" /></div>
+        <div class="container contact-hero-content reveal">
+          <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Contact</span></nav>
+          <p class="eyebrow eyebrow-light"><span></span> We’re here around the clock</p>
+          <h1>Need a hand?<br /><em>Talk to a human.</em></h1>
+          <p>Booking question, airport delivery, or a long-term plan—we’ll help you get it sorted.</p>
+          <div class="contact-quick-links">
+            <a href="tel:+91910108888"><small>Call us</small><strong>+91 91010 8888</strong><span>↗</span></a>
+            <a href="mailto:hello@driveeaserentals.com"><small>Email us</small><strong>hello@driveeaserentals.com</strong><span>↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" aria-labelledby="contact-form-title">
+        <div class="container contact-layout">
+          <div class="contact-form-panel reveal">
+            <div class="section-heading section-heading-compact">
+              <div><p class="eyebrow"><span></span> Send an enquiry</p><h2 id="contact-form-title">What can we help with?</h2></div>
+            </div>
+            <form id="contact-form" class="contact-form form-grid" novalidate>
+              <label class="form-field"><span>First name</span><input class="plain-input" name="firstName" autocomplete="given-name" required placeholder="Your first name" /></label>
+              <label class="form-field"><span>Last name</span><input class="plain-input" name="lastName" autocomplete="family-name" required placeholder="Your last name" /></label>
+              <label class="form-field"><span>Email address</span><input class="plain-input" name="email" type="email" autocomplete="email" required placeholder="you@example.com" /></label>
+              <label class="form-field"><span>Phone number <small>(optional)</small></span><input class="plain-input" name="phone" type="tel" autocomplete="tel" placeholder="+91 98765 43210" /></label>
+              <label class="form-field form-field-wide">
+                <span>What is this about?</span>
+                <select class="plain-input" name="subject" required>
+                  <option value="">Choose a topic</option>
+                  <option>New booking</option>
+                  <option>Existing reservation</option>
+                  <option>Airport pickup</option>
+                  <option>Long-term rental</option>
+                  <option>Corporate account</option>
+                  <option>Something else</option>
+                </select>
+              </label>
+              <label class="form-field form-field-wide"><span>Message</span><textarea class="plain-input" name="message" rows="6" required placeholder="Tell us what you need, and include travel dates if you know them."></textarea></label>
+              <p class="form-feedback form-field-wide" data-contact-feedback aria-live="polite"></p>
+              <div class="contact-submit-row form-field-wide">
+                <p>We typically reply within 30 minutes during business hours.</p>
+                <button class="button button-primary button-large" type="submit">Send enquiry <span>→</span></button>
+              </div>
+            </form>
+            <div class="contact-success" data-contact-success hidden>
+              <div class="confirmation-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6" /></svg></div>
+              <p class="eyebrow"><span></span> Message prepared</p>
+              <h2>Thanks, <span data-contact-name></span>.</h2>
+              <p data-contact-success-message>Your enquiry has been captured. We’ll be in touch shortly.</p>
+              <button class="button button-outline" type="button" data-new-message>Send another message</button>
+            </div>
+          </div>
+
+          <aside class="contact-side reveal">
+            <div class="location-card">
+              <div class="location-map" aria-hidden="true">
+                <span class="map-road road-one"></span><span class="map-road road-two"></span><span class="map-road road-three"></span>
+                <span class="map-dot map-dot-one"></span><span class="map-dot map-dot-two"></span>
+                <span class="map-pin"><svg viewBox="0 0 24 24"><path d="M12 21s7-4.8 7-11a7 7 0 1 0-14 0c0 6.2 7 11 7 11Z" /><circle cx="12" cy="10" r="2.5" /></svg></span>
+                <strong>DRIVEEASE<br />HUB</strong>
+              </div>
+              <div class="location-copy">
+                <p class="micro-label">Our fleet hub</p>
+                <h3>Alpha 1, Greater Noida</h3>
+                <p>Uttar Pradesh 201310<br />Open daily, 7:00–22:00</p>
+                <a href="https://maps.google.com/?q=Alpha+1+Greater+Noida" target="_blank" rel="noreferrer">Open in Maps <span>↗</span></a>
+              </div>
+            </div>
+
+            <div class="support-card">
+              <div class="support-pulse" aria-hidden="true"></div>
+              <p class="micro-label">On the road right now?</p>
+              <h3>24/7 roadside support</h3>
+              <p>If you’re on an active rental and need urgent help, call our priority line.</p>
+              <a href="tel:+91910108888">+91 91010 8888 <span>→</span></a>
+            </div>
+
+            <div class="hours-card">
+              <p class="micro-label">Response hours</p>
+              <dl><div><dt>Mon–Fri</dt><dd>08:00–20:00</dd></div><div><dt>Sat–Sun</dt><dd>09:00–18:00</dd></div><div><dt>Roadside help</dt><dd>24 hours</dd></div></dl>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section prefooter-links" aria-label="Useful links">
+        <div class="container prefooter-grid">
+          <a class="reveal" href="fleet.html"><small>Still deciding?</small><strong>Compare every car</strong><span>↗</span></a>
+          <a class="reveal" href="rental-terms.html"><small>Before you book</small><strong>Read the rental terms</strong><span>↗</span></a>
+          <a class="reveal" href="booking.html"><small>Ready to go?</small><strong>Reserve in minutes</strong><span>↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <div data-site-footer></div>
+    <div class="toast" role="status" aria-live="polite" aria-hidden="true"></div>
+  </body>
+</html>

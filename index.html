@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="DriveEase premium self-drive car rentals in Greater Noida. Browse verified cars, compare transparent prices, and reserve in minutes."
+    />
+    <meta name="theme-color" content="#071126" />
+    <title>DriveEase Rentals — Your road, your rules</title>
+    <link rel="icon" href="assets/logo.png" />
+    <link rel="preload" href="assets/hero.avif" as="image" type="image/avif" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body data-page="home">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div data-site-header></div>
+
+    <main id="main-content">
+      <section class="hero hero-home">
+        <div class="hero-media" role="img" aria-label="Premium SUV driving along a coastal road"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content reveal">
+          <div class="hero-copy">
+            <p class="eyebrow eyebrow-light"><span></span> Your road. Your rules.</p>
+            <h1>Hit the road.<br /><em>We’ll handle the ride.</em></h1>
+            <p class="hero-lede">
+              Premium self-drive cars, transparent pricing, and instant confirmation—ready whenever your next plan begins.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary button-large" href="fleet.html">
+                Explore the fleet
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></svg>
+              </a>
+              <a class="button button-glass button-large" href="booking.html">Book a ride</a>
+            </div>
+          </div>
+
+          <div class="hero-proof" aria-label="Service highlights">
+            <div><strong>4.9</strong><span>Guest rating</span></div>
+            <div><strong>200+</strong><span>Journeys completed</span></div>
+            <div><strong>24/7</strong><span>Roadside support</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking-rail-wrap" aria-labelledby="quick-book-title">
+        <div class="container">
+          <form class="booking-rail reveal" id="home-search-form" novalidate>
+            <div class="booking-rail-heading">
+              <span class="icon-chip" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 21s7-4.8 7-11a7 7 0 1 0-14 0c0 6.2 7 11 7 11Z" /><circle cx="12" cy="10" r="2.5" /></svg>
+              </span>
+              <div>
+                <p class="micro-label">Quick search</p>
+                <h2 id="quick-book-title">Find your perfect ride</h2>
+              </div>
+            </div>
+
+            <label class="field-group field-location">
+              <span>Pick-up location</span>
+              <span class="input-shell">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s7-4.8 7-11a7 7 0 1 0-14 0c0 6.2 7 11 7 11Z" /><circle cx="12" cy="10" r="2.5" /></svg>
+                <select name="location" required>
+                  <option value="">Select location</option>
+                  <option>Greater Noida — Alpha 1</option>
+                  <option>Noida — Sector 62</option>
+                  <option>Delhi — IGI Airport</option>
+                  <option>New Delhi Railway Station</option>
+                </select>
+              </span>
+            </label>
+
+            <label class="field-group">
+              <span>Pick-up</span>
+              <span class="input-shell">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3m10-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v14H4V6a1 1 0 0 1 1-1Z" /></svg>
+                <input type="date" name="pickup" required />
+              </span>
+            </label>
+
+            <label class="field-group">
+              <span>Return</span>
+              <span class="input-shell">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3m10-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v14H4V6a1 1 0 0 1 1-1Z" /></svg>
+                <input type="date" name="return" required />
+              </span>
+            </label>
+
+            <label class="field-group">
+              <span>Car type</span>
+              <span class="input-shell">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 17h14M6 17l-1-5 2-4h10l2 4-1 5M8 17v2m8-2v2M8 12h.01M16 12h.01" /></svg>
+                <select name="type">
+                  <option value="all">All cars</option>
+                  <option value="suv">SUV</option>
+                  <option value="premium-suv">Premium SUV</option>
+                  <option value="sedan">Sedan</option>
+                </select>
+              </span>
+            </label>
+
+            <button class="button button-primary search-button" type="submit">
+              Find cars
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></svg>
+            </button>
+            <p class="form-feedback" data-form-feedback aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section section-fleet-preview" aria-labelledby="fleet-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow"><span></span> Ready for every plan</p>
+              <h2 id="fleet-title">A car for every kind of escape.</h2>
+            </div>
+            <p>
+              Every vehicle is professionally cleaned, inspected before handover, and backed by round-the-clock support.
+            </p>
+          </div>
+
+          <div class="fleet-preview-grid">
+            <article class="vehicle-card vehicle-card-featured reveal">
+              <div class="vehicle-visual">
+                <span class="vehicle-badge">Most popular</span>
+                <img src="assets/cruiser-x7.avif" alt="White Cruiser X7 SUV" loading="lazy" />
+              </div>
+              <div class="vehicle-card-body">
+                <p class="micro-label">SUV</p>
+                <div class="vehicle-title-row">
+                  <h3>Cruiser X7</h3>
+                  <p><strong>₹4,500</strong><span>/ day</span></p>
+                </div>
+                <ul class="spec-list" aria-label="Cruiser X7 features">
+                  <li>7 seats</li><li>Automatic</li><li>Diesel</li>
+                </ul>
+                <a class="card-link" href="booking.html?vehicle=cruiser-x7">Reserve Cruiser X7 <span>↗</span></a>
+              </div>
+            </article>
+
+            <article class="vehicle-card reveal">
+              <div class="vehicle-visual">
+                <span class="vehicle-badge vehicle-badge-dark">Luxury</span>
+                <img src="assets/elite-range-v8.avif" alt="Black Elite Range V8 premium SUV" loading="lazy" />
+              </div>
+              <div class="vehicle-card-body">
+                <p class="micro-label">Premium SUV</p>
+                <div class="vehicle-title-row">
+                  <h3>Elite Range V8</h3>
+                  <p><strong>₹8,000</strong><span>/ day</span></p>
+                </div>
+                <ul class="spec-list" aria-label="Elite Range V8 features">
+                  <li>5 seats</li><li>Automatic</li><li>Petrol</li>
+                </ul>
+                <a class="card-link" href="booking.html?vehicle=elite-range-v8">Reserve Elite Range V8 <span>↗</span></a>
+              </div>
+            </article>
+
+            <article class="vehicle-card reveal">
+              <div class="vehicle-visual">
+                <span class="vehicle-badge vehicle-badge-light">City favourite</span>
+                <img src="assets/executive-class-s.avif" alt="Executive Class S premium sedan" loading="lazy" />
+              </div>
+              <div class="vehicle-card-body">
+                <p class="micro-label">Sedan</p>
+                <div class="vehicle-title-row">
+                  <h3>Executive Class S</h3>
+                  <p><strong>₹3,500</strong><span>/ day</span></p>
+                </div>
+                <ul class="spec-list" aria-label="Executive Class S features">
+                  <li>5 seats</li><li>Automatic</li><li>Petrol</li>
+                </ul>
+                <a class="card-link" href="booking.html?vehicle=executive-class-s">Reserve Executive Class S <span>↗</span></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="centered-action reveal">
+            <a class="button button-outline button-large" href="fleet.html">View the complete fleet</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-experience" aria-labelledby="experience-title">
+        <div class="container experience-grid">
+          <div class="experience-copy reveal">
+            <p class="eyebrow eyebrow-light"><span></span> DriveEase promise</p>
+            <h2 id="experience-title">Freedom feels better without the fine print.</h2>
+            <p>
+              From the first search to key handover, the entire experience is designed to stay clear, quick, and human.
+            </p>
+            <a class="button button-white" href="rental-terms.html">See what’s included</a>
+          </div>
+          <div class="experience-bento">
+            <article class="bento-card bento-blue reveal">
+              <span class="bento-number">01</span>
+              <div>
+                <h3>Transparent pricing</h3>
+                <p>Know the daily rate, taxes, and deposit before you confirm.</p>
+              </div>
+            </article>
+            <article class="bento-card bento-image reveal">
+              <img src="assets/executive-class-s.avif" alt="Executive sedan ready for pickup" loading="lazy" />
+            </article>
+            <article class="bento-card bento-sky reveal">
+              <span class="bento-number">02</span>
+              <div>
+                <h3>Verified, spotless cars</h3>
+                <p>Every car passes a 30-point check before each trip.</p>
+              </div>
+            </article>
+            <article class="bento-card bento-white reveal">
+              <span class="support-pulse" aria-hidden="true"></span>
+              <div>
+                <p class="micro-label">Always on</p>
+                <h3>Real people. 24/7.</h3>
+                <p>Help is one call away throughout your journey.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-process" aria-labelledby="process-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow"><span></span> Four simple steps</p>
+              <h2 id="process-title">Booked before the playlist ends.</h2>
+            </div>
+            <p>A clear, guided flow with instant feedback at every step.</p>
+          </div>
+          <ol class="process-list">
+            <li class="reveal"><span>01</span><h3>Search</h3><p>Set your city and travel dates.</p></li>
+            <li class="reveal"><span>02</span><h3>Choose</h3><p>Compare cars, features, and prices.</p></li>
+            <li class="reveal"><span>03</span><h3>Confirm</h3><p>Review the complete price breakdown.</p></li>
+            <li class="reveal"><span>04</span><h3>Drive</h3><p>Pick up the keys and enjoy the road.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section-testimonial" aria-label="Customer review">
+        <div class="container testimonial-card reveal">
+          <div class="quote-mark" aria-hidden="true">“</div>
+          <blockquote>
+            The car was spotless, the price matched the quote, and the handover took less than ten minutes. Exactly how renting a car should feel.
+          </blockquote>
+          <div class="reviewer">
+            <span>AK</span>
+            <div><strong>Arjun Khanna</strong><small>Weekend trip to Jaipur</small></div>
+          </div>
+          <div class="review-rating" aria-label="5 out of 5 stars">★★★★★ <span>5.0</span></div>
+        </div>
+      </section>
+
+      <section class="section section-cta">
+        <div class="container cta-panel reveal">
+          <div>
+            <p class="eyebrow eyebrow-light"><span></span> Your next drive starts here</p>
+            <h2>Plans change. Freedom shouldn’t.</h2>
+          </div>
+          <a class="button button-white button-large" href="booking.html">Book your ride <span>↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <div data-site-footer></div>
+    <div class="toast" role="status" aria-live="polite" aria-hidden="true"></div>
+  </body>
+</html>

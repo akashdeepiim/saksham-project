@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Reserve a DriveEase rental car in four simple steps with transparent pricing and instant confirmation." />
+    <meta name="theme-color" content="#071126" />
+    <title>Book a Ride — DriveEase Rentals</title>
+    <link rel="icon" href="assets/logo.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body data-page="booking">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div data-site-header></div>
+
+    <main id="main-content">
+      <section class="booking-page-hero">
+        <div class="container reveal">
+          <nav class="breadcrumbs breadcrumbs-dark" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Book a ride</span></nav>
+          <div class="booking-hero-line">
+            <div>
+              <p class="eyebrow"><span></span> Instant reservation</p>
+              <h1>Your next drive,<br /><em>sorted in minutes.</em></h1>
+            </div>
+            <p>Clear choices. Full price visibility. Instant booking feedback.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking-workspace section" aria-labelledby="booking-title">
+        <div class="container">
+          <h2 class="sr-only" id="booking-title">Complete your booking</h2>
+
+          <ol class="booking-stepper reveal" aria-label="Booking progress">
+            <li class="is-active" data-step-indicator="1"><span>1</span><div><strong>Trip</strong><small>When &amp; where</small></div></li>
+            <li data-step-indicator="2"><span>2</span><div><strong>Car</strong><small>Choose your ride</small></div></li>
+            <li data-step-indicator="3"><span>3</span><div><strong>Details</strong><small>About the driver</small></div></li>
+            <li data-step-indicator="4"><span>4</span><div><strong>Confirmed</strong><small>You’re ready</small></div></li>
+          </ol>
+
+          <div class="booking-layout">
+            <div class="booking-stage reveal" data-booking-stage>
+              <section class="booking-step is-active" data-booking-step="1" aria-labelledby="step-one-title">
+                <div class="step-heading">
+                  <span>01</span>
+                  <div><p class="micro-label">Start here</p><h2 id="step-one-title">Tell us about your trip</h2><p>Choose your location and travel dates to see the right cars.</p></div>
+                </div>
+                <form id="trip-form" class="form-grid" novalidate>
+                  <label class="form-field form-field-wide">
+                    <span>Pick-up location</span>
+                    <span class="input-shell input-shell-large">
+                      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s7-4.8 7-11a7 7 0 1 0-14 0c0 6.2 7 11 7 11Z" /><circle cx="12" cy="10" r="2.5" /></svg>
+                      <select name="location" required>
+                        <option value="">Select a pick-up point</option>
+                        <option>Greater Noida — Alpha 1</option>
+                        <option>Noida — Sector 62</option>
+                        <option>Delhi — IGI Airport</option>
+                        <option>New Delhi Railway Station</option>
+                      </select>
+                    </span>
+                    <small>Free pick-up at our Greater Noida hub</small>
+                  </label>
+                  <label class="form-field">
+                    <span>Pick-up date</span>
+                    <span class="input-shell input-shell-large">
+                      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3m10-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v14H4V6a1 1 0 0 1 1-1Z" /></svg>
+                      <input name="pickup" type="date" required />
+                    </span>
+                  </label>
+                  <label class="form-field">
+                    <span>Pick-up time</span>
+                    <span class="input-shell input-shell-large">
+                      <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+                      <select name="pickupTime" required>
+                        <option value="">Select time</option>
+                        <option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option>
+                        <option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option>
+                        <option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option>
+                      </select>
+                    </span>
+                  </label>
+                  <label class="form-field">
+                    <span>Return date</span>
+                    <span class="input-shell input-shell-large">
+                      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3m10-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v14H4V6a1 1 0 0 1 1-1Z" /></svg>
+                      <input name="return" type="date" required />
+                    </span>
+                  </label>
+                  <label class="form-field">
+                    <span>Return time</span>
+                    <span class="input-shell input-shell-large">
+                      <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+                      <select name="returnTime" required>
+                        <option value="">Select time</option>
+                        <option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option>
+                        <option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option>
+                        <option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option>
+                      </select>
+                    </span>
+                  </label>
+                  <label class="form-field form-field-wide">
+                    <span>Preferred car type <small>(optional)</small></span>
+                    <span class="input-shell input-shell-large">
+                      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 17h14M6 17l-1-5 2-4h10l2 4-1 5M8 17v2m8-2v2M8 12h.01M16 12h.01" /></svg>
+                      <select name="type">
+                        <option value="all">Show all cars</option>
+                        <option value="suv">SUV</option>
+                        <option value="premium-suv">Premium SUV</option>
+                        <option value="sedan">Sedan</option>
+                      </select>
+                    </span>
+                  </label>
+                  <p class="form-feedback form-field-wide" data-trip-feedback aria-live="polite"></p>
+                  <div class="step-actions form-field-wide">
+                    <a class="text-link" href="fleet.html">← Browse fleet first</a>
+                    <button class="button button-primary button-large" type="submit">Show available cars <span>→</span></button>
+                  </div>
+                </form>
+              </section>
+
+              <section class="booking-step" data-booking-step="2" aria-labelledby="step-two-title" hidden>
+                <div class="step-heading">
+                  <span>02</span>
+                  <div><p class="micro-label">Available for your dates</p><h2 id="step-two-title">Choose your ride</h2><p>All prices below include standard insurance and roadside support.</p></div>
+                </div>
+                <div class="booking-car-list" data-booking-car-list></div>
+                <p class="form-feedback" data-car-feedback aria-live="polite"></p>
+                <div class="step-actions">
+                  <button class="text-link button-reset" type="button" data-booking-back="1">← Change trip</button>
+                  <button class="button button-primary button-large" type="button" data-continue-details disabled>Continue to details <span>→</span></button>
+                </div>
+              </section>
+
+              <section class="booking-step" data-booking-step="3" aria-labelledby="step-three-title" hidden>
+                <div class="step-heading">
+                  <span>03</span>
+                  <div><p class="micro-label">Final details</p><h2 id="step-three-title">Who’s driving?</h2><p>We’ll use these details only for this reservation.</p></div>
+                </div>
+                <form id="driver-form" class="form-grid" novalidate>
+                  <label class="form-field"><span>First name</span><input class="plain-input" name="firstName" autocomplete="given-name" required placeholder="Your first name" /></label>
+                  <label class="form-field"><span>Last name</span><input class="plain-input" name="lastName" autocomplete="family-name" required placeholder="Your last name" /></label>
+                  <label class="form-field"><span>Email address</span><input class="plain-input" name="email" type="email" autocomplete="email" required placeholder="you@example.com" /></label>
+                  <label class="form-field"><span>Phone number</span><input class="plain-input" name="phone" type="tel" autocomplete="tel" required placeholder="+91 98765 43210" /></label>
+                  <label class="form-field form-field-wide"><span>Special request <small>(optional)</small></span><textarea class="plain-input" name="request" rows="3" placeholder="Airport delivery, child seat, or anything else we should know?"></textarea></label>
+                  <label class="consent-field form-field-wide">
+                    <input type="checkbox" name="ageConfirmation" required />
+                    <span>I confirm that the primary driver is at least 21 years old and has a valid driving licence.</span>
+                  </label>
+                  <label class="consent-field form-field-wide">
+                    <input type="checkbox" name="termsConfirmation" required />
+                    <span>I agree to the <a href="rental-terms.html" target="_blank">rental terms</a> and cancellation policy.</span>
+                  </label>
+                  <p class="form-feedback form-field-wide" data-driver-feedback aria-live="polite"></p>
+                  <div class="step-actions form-field-wide">
+                    <button class="text-link button-reset" type="button" data-booking-back="2">← Change car</button>
+                    <button class="button button-primary button-large" type="submit">Confirm reservation <span>→</span></button>
+                  </div>
+                </form>
+              </section>
+
+              <section class="booking-step" data-booking-step="4" aria-labelledby="step-four-title" hidden>
+                <div class="confirmation-shell" data-confirmation-shell>
+                  <div class="confirmation-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6" /></svg></div>
+                  <p class="eyebrow"><span></span> Reservation confirmed</p>
+                  <h2 id="step-four-title">You’re ready to drive.</h2>
+                  <p>A trip summary has been prepared for <strong data-confirmation-email></strong>.</p>
+                  <div class="booking-reference"><span>Booking reference</span><strong data-booking-reference>DE-000000</strong></div>
+                  <div class="confirmation-details" data-confirmation-details></div>
+                  <div class="confirmation-actions">
+                    <button class="button button-primary" type="button" data-copy-reference>Copy booking ID</button>
+                    <a class="button button-outline" href="index.html">Back to home</a>
+                  </div>
+                  <p class="demo-note">Demo experience: no payment was collected and no real reservation was sent.</p>
+                </div>
+              </section>
+            </div>
+
+            <aside class="booking-summary reveal" data-booking-summary aria-label="Booking summary">
+              <p class="micro-label">Your booking</p>
+              <div class="summary-empty" data-summary-empty>
+                <span aria-hidden="true">⌁</span>
+                <h3>Your trip is taking shape.</h3>
+                <p>Add your dates and choose a car to see the full price here.</p>
+              </div>
+              <div class="summary-content" data-summary-content hidden>
+                <div class="summary-car">
+                  <img data-summary-car-image src="assets/cruiser-x7.avif" alt="" />
+                  <div><small data-summary-car-type>SUV</small><h3 data-summary-car-name>Cruiser X7</h3><button type="button" class="button-reset text-link" data-change-car>Change</button></div>
+                </div>
+                <dl class="summary-route">
+                  <div><dt>Pick-up</dt><dd data-summary-pickup>—</dd></div>
+                  <div><dt>Return</dt><dd data-summary-return>—</dd></div>
+                  <div><dt>Location</dt><dd data-summary-location>—</dd></div>
+                </dl>
+                <div class="summary-price-lines">
+                  <div><span><span data-summary-days>1</span> day rental</span><strong data-summary-rental>₹0</strong></div>
+                  <div><span>Standard protection</span><strong>Included</strong></div>
+                  <div><span>Taxes &amp; fees</span><strong data-summary-tax>₹0</strong></div>
+                </div>
+                <div class="summary-total"><span>Estimated total<small>Pay at pick-up</small></span><strong data-summary-total>₹0</strong></div>
+                <div class="summary-included"><span>✓</span><p><strong>Free cancellation</strong><br />Up to 24 hours before pick-up</p></div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-site-footer></div>
+    <div class="toast" role="status" aria-live="polite" aria-hidden="true"></div>
+  </body>
+</html>
