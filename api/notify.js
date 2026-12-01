@@ -216,7 +216,7 @@ module.exports = async function handler(request, response) {
   if (!apiKey) return response.status(200).json({ ok: true, demo: true });
 
   const from = process.env.RESEND_FROM_EMAIL;
-  const teamEmail = process.env.DRIVEEASE_TEAM_EMAIL;
+  const teamEmail = process.env.RESEND_ADMIN_EMAIL || process.env.DRIVEEASE_TEAM_EMAIL;
   const siteUrl = text(process.env.PUBLIC_SITE_URL, 300).replace(/\/$/, "");
   const replyTo = text(process.env.DRIVEEASE_REPLY_TO || teamEmail, 180);
   if (!from || !teamEmail || !emailPattern.test(teamEmail)) {

@@ -14,8 +14,8 @@ A high-fidelity, responsive, multi-page rental experience built with plain HTML,
 
 The Vercel function at `api/notify.js` uses Resend's Batch Email API to send two idempotent transactional emails per action:
 
-- Booking: branded customer confirmation + team booking alert
-- Contact: branded customer acknowledgement + team enquiry alert
+- Booking: branded customer confirmation + admin booking confirmation
+- Contact: branded customer acknowledgement + admin enquiry confirmation
 
 If `RESEND_API_KEY` is missing, the UI runs in safe demo mode and no email is sent.
 
@@ -39,7 +39,7 @@ The static preview cannot execute the Vercel function, so email delivery stays i
 
    - `RESEND_API_KEY` — Resend API key
    - `RESEND_FROM_EMAIL` — verified sender, for example `DriveEase Rentals <bookings@yourdomain.com>`
-   - `DRIVEEASE_TEAM_EMAIL` — internal inbox that receives booking and enquiry alerts
+   - `RESEND_ADMIN_EMAIL` — internal recipient for every booking and enquiry; set to `saksham.singhal.28@gmail.com` in the provided configuration example
    - `DRIVEEASE_REPLY_TO` — optional support inbox used for customer replies
    - `PUBLIC_SITE_URL` — deployed URL used in email call-to-action links
 
